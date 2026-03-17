@@ -1,0 +1,90 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+html,body{
+    height: 100%;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    width:100%;
+    padding:15px;
+}
+header .empty{
+    width:88%;
+}
+header nav{
+    width: 12%;
+    display: flex;
+    gap:13px;
+
+}
+header nav .link{
+     display: flex;
+    gap:13px;
+}
+header nav .link a{
+   text-decoration: none;
+   font-size: 13px;
+    
+}
+header nav .link a:hover{
+text-decoration: underline;
+}
+header nav .icons{
+    display: flex;
+    gap: 13px;
+}
+section{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+section .main{
+width: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:30px;
+}
+section .main h1{
+    font-size: 80px;
+}
+section .main input{
+width: 100%;
+    padding: 10px;
+    height: 50px;
+    border-radius: 50px;
+    border: none;
+
+}
+section .btn{
+    display: flex;
+    gap: 10px;
+}
+section .btn button{
+    background-color: #303134;
+padding: 10px 16px;
+border: none;
+border-radius: 7px;
+}
+section p{
+    margin-top: 30px;
+    font-size: 13px;
+}
+section p a{
+    text-decoration: none;
+    color: #99C3FF;
+}
+section p a:hover{
+    text-decoration: underline;
+}
+
